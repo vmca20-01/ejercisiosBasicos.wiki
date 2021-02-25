@@ -6,4 +6,7 @@
 
 44.-Crear dos matrices de nxn y sumar sus valores, los resultados se deben almacenar en otra matriz. Los valores y la longitud, serán insertados por el usuario. Mostrar las matrices originales y el resultado.
 
-![](https://drive.google.com/file/d/1ZvY0n_Nc0e95rgA2XbTx8cdjbDnRA0rN/view?usp=sharing)
+   0 1 3     1 2 3     1 3 6
+   4 4 4  +  5 5 5  =  9 9 9
+   1 2 3     1 1 1     2 3 4
+***
