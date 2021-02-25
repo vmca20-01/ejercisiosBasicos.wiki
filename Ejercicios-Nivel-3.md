@@ -108,4 +108,10 @@ Muestra el contenido de cada array multidimensional.
   6. EL sueldo promedio de las mujeres que trabajan.
   7. Usa todos los métodos que veas necesarios, piensa que es aquello que se repite o que puede ser mejor tenerlo por separado
 
-
+52.-Sea M una matriz de enteros de “n” filas por “m” columnas, ambas positivas y menores que 10.
+   Realice un programa en C++ que permita: 
+   1.  Solicitar el ingreso de n y m, según las restricciones indicadas. 
+   2.  Ingresar cada uno de los valores de la matriz. 
+   3.  Mostrar, para cada fila, la suma de sus valores, y el menor valor almacenado. 
+   4.  Mostrar, para cada columna, el promedio de sus valores y el mayor valor. 
+   5.  El mayor valor almacenado en toda la Matriz, indicando en que fila y columna se encuentra
