@@ -11,14 +11,16 @@
 33.-Crea un array de caracteres que contenga de la ‘A’ a la ‘Z’ (solo las mayúsculas).
    Después, ve pidiendo posiciones del array &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;por teclado y si la posición es correcta, se añadirá a una cadena que se mostrara al final, se dejará de insertar cuando se &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;introduzca un -1.
 
-> Por ejemplo, si escribo los siguientes números 
->      0 //Añadira la ‘A’
->      5 //Añadira la ‘F’
->      25 //Añadira la ‘Z’
->      50 //Error, inserte otro numero
->     -1 //fin
+<pre>
+ Por ejemplo, si escribo los siguientes números 
+      0 //Añadira la ‘A’
+      5 //Añadira la ‘F’
+      25 //Añadira la ‘Z’
+      50 //Error, inserte otro numero
+     -1 //fin
 
-> Cadena resultante: AFZ
+ Cadena resultante: AFZ
+</pre>
 
 34.-Pide al usuario por teclado una frase y pasa sus caracteres a un array de caracteres.Hacerlo con o sin métodos de String.
 
