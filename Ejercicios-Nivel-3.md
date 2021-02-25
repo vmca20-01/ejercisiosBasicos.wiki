@@ -156,8 +156,8 @@ EJEMPLO DE MATRIZ RESULTANTE:
 </pre>
 
 55.-Se tiene la siguiente información:
-A.Nombres de 4 operarios.
-B.Ingresos en concepto de sueldo, cobrado por cada operario, en los últimos 3 meses. Realizar un programa para:
+Nombres de 4 operarios.
+Ingresos en concepto de sueldo, cobrado por cada operario, en los últimos 3 meses. Realizar un programa para:
   1. Realizar el ingreso de la información mencionada.
   2. Generar un vector que contenga el ingreso acumulado en sueldos en los últimos 3 meses para cada operario.
   3. Mostrar por pantalla el total pagado en sueldos a todos los operarios en los últimos 3 meses.
@@ -189,12 +189,13 @@ Ingrese sueldo 1:150
 Ingrese sueldo 2:185
 Ingrese sueldo 3:200
 
-----Estadistica de Sueldos----
+<pre>
+----Estadística de Sueldos----
 Total de sueldos pagados por Operario
 Luisito Buendia --- 138
 Pamelita Martinez --- 169
 Claudia Monterrosa --- 450
 Gabriela Belen --- 535
 El operario con mayor sueldo es Gabriela Belen  que tiene un sueldo de 535
-
+</pre>
 
