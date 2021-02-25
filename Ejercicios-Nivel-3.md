@@ -96,4 +96,16 @@ Tendremos un pequeño menú con las siguientes opciones:
 Haz un método que sume los arrays multidimensionales, es decir, la posición 0, 0 del array1 con la posición del array2 y así sucesivamente, este método no debe devolver nada, haciendo que deba pasarse el array multidimensional de suma como parámetro.
 Muestra el contenido de cada array multidimensional.
 
+51) Queremos realizar una encuesta a 10 personas, en esta encuesta indicaremos el sexo (1=masculino, 2=femenino), si trabaja (1=si trabaja, 2= no trabaja) 
+    y su sueldo (si tiene un trabajo, sino sera un cero) estará entre 600 y 2000 (valor entero).
+    Los valores pueden ser generados aleatoriamente. Calcula y muestra lo siguiente:
+
+  a. Porcentaje de hombres (tengan o no trabajo).
+  b. Porcentaje de mujeres (tengan o no trabajo).
+  c. Porcentaje de hombres que trabajan.
+  d. Porcentaje de mujeres que trabajan.
+  e. El sueldo promedio de las hombres que trabajan.
+  f. EL sueldo promedio de las mujeres que trabajan.
+  g. Usa todos los métodos que veas necesarios, piensa que es aquello que se repite o que puede ser mejor tenerlo por separado
+
 
