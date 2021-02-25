@@ -13,6 +13,7 @@
 
 <pre>
  Por ejemplo, si escribo los siguientes números 
+
       0 //Añadira la ‘A’
       5 //Añadira la ‘F’
       25 //Añadira la ‘Z’
