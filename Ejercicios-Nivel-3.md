@@ -115,3 +115,21 @@ Muestra el contenido de cada array multidimensional.
    3.  Mostrar, para cada fila, la suma de sus valores, y el menor valor almacenado. 
    4.  Mostrar, para cada columna, el promedio de sus valores y el mayor valor. 
    5.  El mayor valor almacenado en toda la Matriz, indicando en que fila y columna se encuentra
+53)Elabore un programa en C# que lea una matriz de m X n (m y n son valores positivos menores a 10) y la escriba poniendo las columnas como renglones y los renglones como columnas.  
+   Por ejemplo:  Si  el  usuario  ingresó  como  valores  de  m=3  y  n=5,  y  para  cada  celda  de  la  matriz  lo siguiente:
+
+<pre>
+  EJEMPLO DE MATRIZ:
+
+    4 7 1 3 5 
+    2 0 6 9 7 
+    3 1 2 6 4 
+
+  EJEMPLO DE MATRIZ TRANSPUESTA:
+
+    4 2 3 
+    7 0 1 
+    1 6 2 
+    3 9 6 
+    5 7 4
+</pre>
