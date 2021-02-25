@@ -1,4 +1,4 @@
-## Ejercicios Nivel 2
+## Ejercicios de Lógica Básica II
 
 29.-Crea un array de 10 posiciones de números con valores pedidos por teclado,muestra por consola el indice y el valor al que &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;corresponde.Haz dos métodos, uno para rellenar valores y otro para mostrar.
 
