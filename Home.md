@@ -32,3 +32,5 @@
 15.-Imprimir, contar y sumar los múltiplos de 2 que hay entre una serie de números.
 
 16.-Hacer un pseudocódigo que cuente las veces que aparece una determinada letra en una frase que introduciremos por teclado.
+
+17.-Hacer un programa que calcule independientemente la suma de los pares y los impares de los números entre 1 y 1000, utilizando un Switch.
