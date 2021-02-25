@@ -83,11 +83,11 @@ Tendremos un pequeño menú con las siguientes opciones:
 
 49.-Vamos a realizar el típico juego del 3 en raya, donde habrá dos jugadores que tengan que hacer el 3 en raya, los signos serán el X y el O, cuando haya una posición vacía habrá un –
 
-  1.El tablero de juego, será una matriz de 3×3 de char.
+  1. El tablero de juego, será una matriz de 3×3 de char.
 
-  2.El juego termina cuando uno de los jugadores hace 3 en raya o si no hay más posiciones que poner.
+  2. El juego termina cuando uno de los jugadores hace 3 en raya o si no hay más posiciones que poner.
 
-  3.El juego debe pedir las posiciones donde el jugador actual quiera poner su marca, esta debe ser validada y por supuesto que no haya una marca ya puesta.
+  3. El juego debe pedir las posiciones donde el jugador actual quiera poner su marca, esta debe ser validada y por supuesto que no haya una marca ya puesta.
 
     Realízalo de forma modular, como en el anterior, puedes reutilizar funciones o crear nuevas versiones de ellas.
 
