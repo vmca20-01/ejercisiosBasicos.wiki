@@ -91,7 +91,7 @@ Tendremos un pequeño menú con las siguientes opciones:
 
     Realízalo de forma modular, como en el anterior, puedes reutilizar funciones o crear nuevas versiones de ellas.
 
-50.-Crea dos arrays multidimensionales de 2×3 y rellenalos como quieras (números aleatorios, por teclado o definido al crear el array).
+50.-Crea dos arrays multidimensionales de 2×3 y rellenalos como quieras(números aleatorios, por teclado o definido al crear el array).
 
 Haz un método que sume los arrays multidimensionales, es decir, la posición 0, 0 del array1 con la posición del array2 y así sucesivamente, este método no debe devolver nada, haciendo que deba pasarse el array multidimensional de suma como parámetro.
 Muestra el contenido de cada array multidimensional.
