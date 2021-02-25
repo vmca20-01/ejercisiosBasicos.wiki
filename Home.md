@@ -14,3 +14,11 @@
    que introducimos por teclado.
 
 7.-Introducir tantas frases como queramos y contarlas.
+
+8.-Introducir un numero por teclado. Que nos diga si es positivo o negativo.
+
+9.-Introducir un numero por teclado. Que nos diga si es par o impar.
+
+10.-Imprimir y contar los múltiplos de 3 desde 1 hasta un numero que introducimos por teclado.
+
+11.-Hacer un pseudocódigo que imprima los números del 1 al 100. Que calcule la suma de todos los números pares por un lado, y por otro, la de todos los impares.
