@@ -27,6 +27,12 @@
 
 > Cadena resultante: AFZ
 
+34.-Pide al usuario por teclado una frase y pasa sus caracteres a un array de caracteres. Puedes hacer con o sin métodos de String.
 
+35.-Crea un array de números de un tamaño pasado por teclado, el array contendrá números aleatorios entre 1 y 300 
+   y mostrar aquellos números que acaben en un dígito que nosotros le indiquemos por teclado (debes controlar que se introduce un numero correcto), 
+   estos deben guardarse en un nuevo array. 
+
+> Por ejemplo, en un array de 10 posiciones e indicamos mostrar los números acabados en 5, podría salir 155, 25, etc.
 
 
