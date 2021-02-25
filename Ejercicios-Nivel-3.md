@@ -109,7 +109,7 @@ Muestra el contenido de cada array multidimensional.
   7. Usa todos los métodos que veas necesarios, piensa que es aquello que se repite o que puede ser mejor tenerlo por separado
 
 52.-Sea M una matriz de enteros de “n” filas por “m” columnas, ambas positivas y menores que 10.
-   Realice un programa en C++ que permita: 
+   Realice un programa en C# &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;que permita: 
    1.  Solicitar el ingreso de n y m, según las restricciones indicadas. 
    2.  Ingresar cada uno de los valores de la matriz. 
    3.  Mostrar, para cada fila, la suma de sus valores, y el menor valor almacenado. 
