@@ -28,7 +28,7 @@
 46.-Generar una matriz de 3×3 con números aleatorios sin repetirse.
 
 47.-Dada la matriz anterior, realizar la suma de una columna o fila aleatoria
-    (tanto la elección de la fila o columna, como de elegir si elegir una columna o fila)
+    (tanto la elección de la fila o columna, como de elegir si &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;elegir una columna o fila)
 
 48.-Nos piden que implementemos el software para una máquina expendedora de golosinas.
    Cada golosina tiene un nombre y un precio para ahorrar tiempo, os paso los datos que tendrá a continuación (copiar y pegar):
