@@ -8,7 +8,9 @@
     usuario. Mostrar las matrices originales y el resultado.
 
 
-   \# 0 1 3     1 2 3     1 3 6
-   \# 4 4 4  +  5 5 5  =  9 9 9
-   \# 1 2 3     1 1 1     2 3 4
+<rawtext>
+   0 1 3     1 2 3     1 3 6
+   4 4 4  +  5 5 5  =  9 9 9
+   1 2 3     1 1 1     2 3 4
+</rawtext>
 
