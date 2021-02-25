@@ -100,12 +100,12 @@ Muestra el contenido de cada array multidimensional.
     y su sueldo (si tiene un trabajo, sino sera un cero) estará entre 600 y 2000 (valor entero).
     Los valores pueden ser generados aleatoriamente. Calcula y muestra lo siguiente:
 
-  a. Porcentaje de hombres (tengan o no trabajo).
-  b. Porcentaje de mujeres (tengan o no trabajo).
-  c. Porcentaje de hombres que trabajan.
-  d. Porcentaje de mujeres que trabajan.
-  e. El sueldo promedio de las hombres que trabajan.
-  f. EL sueldo promedio de las mujeres que trabajan.
-  g. Usa todos los métodos que veas necesarios, piensa que es aquello que se repite o que puede ser mejor tenerlo por separado
+  1. Porcentaje de hombres (tengan o no trabajo).
+  2. Porcentaje de mujeres (tengan o no trabajo).
+  3. Porcentaje de hombres que trabajan.
+  4. Porcentaje de mujeres que trabajan.
+  5. El sueldo promedio de las hombres que trabajan.
+  6. EL sueldo promedio de las mujeres que trabajan.
+  7. Usa todos los métodos que veas necesarios, piensa que es aquello que se repite o que puede ser mejor tenerlo por separado
 
 
