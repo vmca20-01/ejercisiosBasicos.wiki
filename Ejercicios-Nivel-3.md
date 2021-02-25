@@ -1,4 +1,4 @@
-## Ejercicios Nivel 3
+## Ejercicios con Matrices
 
 42.-Crear una matriz de 3×3 con los números del 1 al 9. Mostrar por pantalla, tal como aparece en la matriz.
 
