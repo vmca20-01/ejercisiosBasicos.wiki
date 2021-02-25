@@ -40,4 +40,21 @@
 
 20.-Realizar la tabla de multiplicar de un numero entre 0 y 10.
 
+21.-Simular cien tiradas de dos dados y contar las veces que entre los dos suman 10.
+
+22.-Introducir dos números por teclado y mediante un menú, calcule su suma, su resta, su multiplicación o su división.
+
+23.-Hacer un programa que nos permita introducir un numero por teclado y sobre el se realicen las siguientes operaciones: comprobar si es primo, hallar
+     su factorial o imprimir su tabla de multiplicar.
+
+25.-Generar una matriz de 4 filas y 5 columnas con números aleatorios entre 1 y 100, e imprimirla.
+
+26.-Crear una tabla de 3 paginas, 4 filas y 5 columnas donde el primer elemento valga 1, el segundo 2, el tercero 3 y as¡ sucesivamente,e imprimirla.
+
+27.-Crear un programa que procese archivos con extensión .txt y muestre su contenido en consola y finalmente muestre la cantidad de caracteres que posee.
+
+28.-Introducir un numero y convertirlo a letras (De 0 a 10 000).
+
+
+
 
