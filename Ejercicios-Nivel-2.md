@@ -29,7 +29,7 @@
 
 36.-Crea una aplicación que pida un numero por teclado y después comprobaremos si el numero introducido es capicua, 
     es &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;decir, que se lee igual sin importar la dirección. Por ejemplo, si introducimos 30303 es capicua, 
-    si introducimos 30430 no es &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;capicua. Piensa como puedes dar la vuelta al número. Una forma de pasar un número a un array es esta &nbsp;&nbsp;Character.getNumericValue(cadena.charAt(posicion)).
+    si introducimos 30430 no es &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;capicua. Piensa como puedes dar la vuelta al número. Una forma de pasar un número a un array es esta &nbsp;&nbsp;&nbsp;&nbsp;Character.getNumericValue(cadena.charAt(posicion)).
 
 37.-Dado un array de números de 5 posiciones con los siguiente valores {1,2,3,4,5}, 
      guardar los valores de este array en otro array distinto pero con los valores invertidos, 
