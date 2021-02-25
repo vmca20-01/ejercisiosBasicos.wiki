@@ -4,7 +4,7 @@
 
 30.-Crea un array de números donde le indicamos por teclado el tamaño del array,rellenaremos el array con números aleatorios &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;entre 0 y 9, al final muestra por pantalla el valor de cada posición y la suma de todos los valores. Haz un método para &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;rellenar el array (que tenga como parámetros los números entre los que tenga que generar), para mostrar el contenido y la &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;suma del array y un método privado para generar número aleatorio (lo puedes usar para otros ejercicios).
 
-31.-Crea un array de números de un tamaño pasado por teclado, el array contendrá números aleatorios primos entre los &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;números deseados, por último nos indica cual es el mayor de todos.Haz un método para comprobar que el número aleatorio es primo, puedes hacer todos lo métodos que necesites.
+31.-Crea un array de números de un tamaño pasado por teclado, el array contendrá números aleatorios primos entre los &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;números deseados, por último nos indica cual es el mayor de todos.Haz un método para comprobar que el número &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;aleatorio es primo, puedes hacer todos lo métodos que necesites.
 
 32.-Crea un array de números de 100 posiciones, que contendrá los números del 1 al 100. Obtén la suma de todos ellos y la media.
 
