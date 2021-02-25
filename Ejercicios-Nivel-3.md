@@ -58,7 +58,6 @@
 
 
    -------COPIAR Y PEGAR ESTO-------
-
 </pre>
 también tendrán una cantidad inicial, que en principio será de 5.
 
