@@ -1,4 +1,4 @@
-## Ejercicios de Lógica Básica
+## Ejercicios de Lógica Básica I
 
 1.-Hacer un pseudocódigo que imprima los números del 1 al 100.
 
