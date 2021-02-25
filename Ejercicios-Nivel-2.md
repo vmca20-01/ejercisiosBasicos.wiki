@@ -9,8 +9,7 @@
 32.-Crea un array de números de 100 posiciones, que contendrá los números del 1 al 100. Obtén la suma de todos ellos y la &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;media.
 
 33.-Crea un array de caracteres que contenga de la ‘A’ a la ‘Z’ (solo las mayúsculas).
-   Después, ve pidiendo posiciones del array &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;por teclado y si la posición es correcta, se añadirá a una cadena que se mostrara al final, 
-   se dejará de insertar cuando se introduzca un -1.
+   Después, ve pidiendo posiciones del array &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;por teclado y si la posición es correcta, se añadirá a una cadena que se mostrara al final, se dejará de insertar cuando se &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;introduzca un -1.
 
 > Por ejemplo, si escribo los siguientes números 
 >      0 //Añadira la ‘A’
