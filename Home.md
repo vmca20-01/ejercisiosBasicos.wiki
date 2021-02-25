@@ -53,7 +53,7 @@
 
 26.-Crear una tabla de 3 paginas, 4 filas y 5 columnas donde el primer elemento valga 1, el segundo 2, el tercero 3 y as¡ sucesivamente,e imprimirla.
 
-27.-Crear un programa que procese archivos con extensión .txt y muestre su contenido en consola y finalmente muestre la cantidad de caracteres que posee.
+27.-Crear un programa que procese archivos con extensión .txt y muestre su contenido en consola y finalmente muestre la &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cantidad de caracteres que posee.
 
 28.-Introducir un numero y convertirlo a letras (De 0 a 10 000).
 
