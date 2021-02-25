@@ -64,19 +64,19 @@ también tendrán una cantidad inicial, que en principio será de 5.
 
 Tendremos un pequeño menú con las siguientes opciones:
 
-  1.Pedir golosina: pedirá la posición de la golosina que quiera. Esta máquina tiene golosinas en cada posición, 
-                    identificados por su fila y columna, que será lo que introduzca el usuario al pedir una golosina, 
+1.   Pedir golosina: pedirá la posición de la golosina que quiera. Esta máquina tiene golosinas en cada posición, 
+                     identificados por su fila y columna, que será lo que introduzca el usuario al pedir una golosina, 
                     por ejemplo si el usuario teclea 20 significa que está pidiendo la golosina que está en la fila 2 columna 0. 
                     Cuando no haya más golosinas se le indicará al usuario. Solo puede pedir una golosina y supondremos que el usuario siempre tiene dinero al elegir. 
-                    Recuerda de disminuir la cantidad la pedir.
+                     Recuerda de disminuir la cantidad la pedir.
 
-  2.Mostrar golosinas: mostrara todas las golosinas disponibles. Mostrará el código que debe introducir el usuario, el nombre y el precio. La cantidad no se mostrará.
+2.  Mostrar golosinas: mostrara todas las golosinas disponibles. Mostrará el código que debe introducir el usuario, el nombre y el precio. La cantidad no se mostrará.
 
-  3.Rellenar golosinas: esta es una función exclusiva de un técnico por lo que nos pedirá una contraseña, si el usuario escribe “MaquinaExpendedora2017” le pedirá la posición de la golosina y la cantidad.
+3.   Rellenar golosinas: esta es una función exclusiva de un técnico por lo que nos pedirá una contraseña, si el usuario escribe “MaquinaExpendedora2017” le pedirá la posición de la golosina y la cantidad.
 
-  4.Apagar maquina: sale del programa, antes de salir mostrara las ventas totales durante la ejecución del programa.
- 
-    El programa debe ser modularizado, es decir, todas las funciones que veas que sean necesarias debes crearlas, así como todas aquellas acciones que veas que se repitan. Piensa que funciones pueden ser.
+4.   Apagar maquina: sale del programa, antes de salir mostrara las ventas totales durante la ejecución del programa.
+  
+     El programa debe ser modularizado, es decir, todas las funciones que veas que sean necesarias debes crearlas, así como todas aquellas acciones que veas que se repitan. Piensa que funciones pueden ser.
 
     Las funciones deben ser lo más genéricas posibles.
 
