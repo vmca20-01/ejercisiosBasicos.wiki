@@ -51,7 +51,7 @@
 
 25.-Generar una matriz de 4 filas y 5 columnas con números aleatorios entre 1 y 100, e imprimirla.
 
-26.-Crear una tabla de 3 paginas, 4 filas y 5 columnas donde el primer elemento valga 1, el segundo 2, el tercero 3 y as¡ sucesivamente,e imprimirla.
+26.-Crear una tabla de 3 paginas, 4 filas y 5 columnas donde el primer elemento valga 1, el segundo 2, el tercero 3 y as¡ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sucesivamente,e imprimirla.
 
 27.-Crear un programa que procese archivos con extensión .txt y muestre su contenido en consola y finalmente muestre la &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cantidad de caracteres que posee.
 
