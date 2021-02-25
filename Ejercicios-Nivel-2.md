@@ -32,7 +32,7 @@
     si introducimos 30430 no es &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;capicua. Piensa como puedes dar la vuelta al número. Una forma de pasar un número a un array es esta &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Character.getNumericValue(cadena.charAt(posicion)).
 
 37.-Dado un array de números de 5 posiciones con los siguiente valores {1,2,3,4,5}, 
-     guardar los valores de este array en otro array distinto pero con los valores invertidos, 
+     guardar los valores de este array en otro &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;array distinto pero con los valores invertidos, 
      es decir, que el segundo array deberá tener los valores {5,4,3,2,1}.
 
 38.-Indica si dos arrays creados por ti son iguales
