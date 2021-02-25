@@ -6,7 +6,7 @@
 
 31.-Crea un array de números de un tamaño pasado por teclado, el array contendrá números aleatorios primos entre los &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;números deseados, por último nos indica cual es el mayor de todos.Haz un método para comprobar que el número &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;aleatorio es primo, puedes hacer todos lo métodos que necesites.
 
-32.-Crea un array de números de 100 posiciones, que contendrá los números del 1 al 100. Obtén la suma de todos ellos y la media.
+32.-Crea un array de números de 100 posiciones, que contendrá los números del 1 al 100. Obtén la suma de todos ellos y la &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;media.
 
 33.-Crea un array de caracteres que contenga de la ‘A’ a la ‘Z’ (solo las mayúsculas).
    Después, ve pidiendo posiciones del array por teclado y si la posición es correcta, se añadirá a una cadena que se mostrara al final, 
