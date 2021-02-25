@@ -1,6 +1,4 @@
- # Ejercicios de Lógica en C#
-
-## Ejercicios Nivel 1
+## Ejercicios de Lógica Básica
 
 1.-Hacer un pseudocódigo que imprima los números del 1 al 100.
 
