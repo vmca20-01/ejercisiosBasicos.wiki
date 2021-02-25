@@ -81,7 +81,7 @@ Tendremos un pequeño menú con las siguientes opciones:
 
     No se deben utilizar POO para este ejercicio.
 
-49.-Vamos a realizar el típico juego del 3 en raya, donde habrá dos jugadores que tengan que hacer el 3 en raya, los signos serán el X y el O, cuando haya una posición vacía habrá un –
+49.-Vamos a realizar el típico juego del 3 en raya, donde habrá dos jugadores que tengan que hacer el 3 en raya, los signos &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;serán el X y el O, cuando haya una posición vacía habrá un –
 
   1. El tablero de juego, será una matriz de 3×3 de char.
 
