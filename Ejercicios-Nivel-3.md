@@ -25,3 +25,60 @@
 
   [VER GRAFICO](https://www.discoduroderoer.es/ejercicios-propuestos-y-resueltos-matrices-de-java/)
 
+46.-Generar una matriz de 3×3 con números aleatorios sin repetirse.
+
+47.-Dada la matriz anterior, realizar la suma de una columna o fila aleatoria
+    (tanto la elección de la fila o columna, como de elegir si elegir una columna o fila)
+
+48.-Nos piden que implementemos el software para una máquina expendedora de golosinas.
+   Cada golosina tiene un nombre y un precio para ahorrar tiempo, os paso los datos que tendrá a continuación (copiar y pegar):
+
+<pre>
+   -------COPIAR Y PEGAR ESTO-------
+
+   String[][] nombresGolosinas = {
+ 
+            {"KitKat", "Chicles de fresa", "Lacasitos", "Palotes"},
+ 
+            {"Kinder Bueno", "Bolsa variada Haribo", "Chetoos", "Twix"},
+ 
+            {"Kinder Bueno", "M&M'S", "Papa Delta", "Chicles de menta"},
+ 
+            {"Lacasitos", "Crunch", "Milkybar", "KitKat"}};
+
+   double[][] precio = {
+ 
+              {1.1, 0.8, 1.5, 0.9},
+ 
+              {1.8, 1, 1.2, 1},
+ 
+              {1.8, 1.3, 1.2, 0.8},
+ 
+              {1.5, 1.1, 1.1, 1.1}};
+
+
+   -------COPIAR Y PEGAR ESTO-------
+
+</pre>
+también tendrán una cantidad inicial, que en principio será de 5.
+
+Tendremos un pequeño menú con las siguientes opciones:
+
+  1.Pedir golosina: pedirá la posición de la golosina que quiera. Esta máquina tiene golosinas en cada posición, 
+                    identificados por su fila y columna, que será lo que introduzca el usuario al pedir una golosina, 
+                    por ejemplo si el usuario teclea 20 significa que está pidiendo la golosina que está en la fila 2 columna 0. 
+                    Cuando no haya más golosinas se le indicará al usuario. Solo puede pedir una golosina y supondremos que el usuario siempre tiene dinero al elegir. 
+                    Recuerda de disminuir la cantidad la pedir.
+
+  2.Mostrar golosinas: mostrara todas las golosinas disponibles. Mostrará el código que debe introducir el usuario, el nombre y el precio. La cantidad no se mostrará.
+
+  3.Rellenar golosinas: esta es una función exclusiva de un técnico por lo que nos pedirá una contraseña, si el usuario escribe “MaquinaExpendedora2017” le pedirá la posición de la golosina y la cantidad.
+
+  4.Apagar maquina: sale del programa, antes de salir mostrara las ventas totales durante la ejecución del programa.
+ 
+    El programa debe ser modularizado, es decir, todas las funciones que veas que sean necesarias debes crearlas, así como todas aquellas acciones que veas que se repitan. Piensa que funciones pueden ser.
+
+    Las funciones deben ser lo más genéricas posibles.
+
+    No se deben utilizar POO para este ejercicio.
+
