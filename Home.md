@@ -33,11 +33,11 @@
 
 16.-Hacer un pseudocódigo que cuente las veces que aparece una determinada letra en una frase que introduciremos por teclado.
 
-17.-Hacer un programa que calcule independientemente la suma de los pares y los impares de los números entre 1 y 1000, utilizando un Switch.
+**17.-Hacer un programa que calcule independientemente la suma de los pares y los impares de los números entre 1 y 1000, utilizando un Switch.**
 
 18.-Introducir una frase por teclado. Imprimirla cinco veces en filas consecutivas, pero cada impresión ir desplazada cuatro columnas hacia la derecha.
 
-19.-Introducir un numero menor de 5000 y pasarlo a numero romano.
+**19.-Introducir un numero menor de 5000 y pasarlo a numero romano.**
 
 20.-Realizar la tabla de multiplicar de un numero entre 0 y 10.
 
