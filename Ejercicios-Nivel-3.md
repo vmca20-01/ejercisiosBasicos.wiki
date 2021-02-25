@@ -165,6 +165,7 @@ Ingresos en concepto de sueldo, cobrado por cada operario, en los últimos 3 mes
 
 Esta es la impresión que debe de mostrar el sistema:
 
+<pre>
 Ingrese el nombre el operario 1:Luisito
 Ingrese el apellido del operario 1:Buendia
 Ingrese sueldo 1:45
@@ -189,7 +190,6 @@ Ingrese sueldo 1:150
 Ingrese sueldo 2:185
 Ingrese sueldo 3:200
 
-<pre>
 ----Estadística de Sueldos----
 Total de sueldos pagados por Operario
 Luisito Buendia --- 138
