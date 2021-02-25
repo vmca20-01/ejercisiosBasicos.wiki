@@ -2,8 +2,7 @@
 
 29.-Crea un array de 10 posiciones de números con valores pedidos por teclado,muestra por consola el indice y el valor al que &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;corresponde.Haz dos métodos, uno para rellenar valores y otro para mostrar.
 
-30.-Crea un array de números donde le indicamos por teclado el tamaño del array,rellenaremos el array con números aleatorios &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;entre 0 y 9, 
-   al final muestra por pantalla el valor de cada posición y la suma de todos los valores. Haz un método para rellenar el array (que tenga como parámetros los números entre los que tenga que generar), para mostrar el contenido y la suma del array y un método privado para generar número aleatorio (lo puedes usar para otros ejercicios).
+30.-Crea un array de números donde le indicamos por teclado el tamaño del array,rellenaremos el array con números aleatorios &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;entre 0 y 9, al final muestra por pantalla el valor de cada posición y la suma de todos los valores. Haz un método para rellenar el array (que tenga como parámetros los números entre los que tenga que generar), para mostrar el contenido y la suma del array y un método privado para generar número aleatorio (lo puedes usar para otros ejercicios).
 
 31.-Crea un array de números de un tamaño pasado por teclado, el array contendrá números aleatorios primos entre los números deseados, 
    por último nos indica cual es el mayor de todos.Haz un método para comprobar que el número aleatorio es primo, puedes hacer todos lo métodos que 
