@@ -1,5 +1,7 @@
  # Ejercicios de Lógica en C#
 
+## Ejercicios Nivel 1
+
 1.-Hacer un pseudocódigo que imprima los números del 1 al 100.
 
 2.-Hacer un pseudocódigo que imprima los números del 100 al 0, en orden decreciente.
