@@ -6,4 +6,4 @@
 
 44.-Crear dos matrices de nxn y sumar sus valores, los resultados se deben almacenar en otra matriz. Los valores y la longitud, serán insertados por el usuario. Mostrar las matrices originales y el resultado.
 
-![](https://drive.google.com/file/d/1ZvY0n_Nc0e95rgA2XbTx8cdjbDnRA0rN/view?usp=sharing)
+![imagen](https://drive.google.com/file/d/1ZvY0n_Nc0e95rgA2XbTx8cdjbDnRA0rN/view?usp=sharing)
