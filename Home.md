@@ -24,7 +24,7 @@
 
 12.-Imprimir y contar los números que son múltiplos de 2 o de 3 que hay entre 1 y 100.
 
-13.-Hacer un pseudocódigo que imprima el mayor y el menor de una serie de cinco números que vamos introduciendo por &nbsp;&nbsp;&nbsp;&nbsp;teclado.
+13.-Hacer un pseudocódigo que imprima el mayor y el menor de una serie de cinco números que vamos introduciendo por &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;teclado.
 
 14.-Imprimir diez veces la serie de números del 1 al 10.
 
