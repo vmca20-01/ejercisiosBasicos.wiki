@@ -34,7 +34,7 @@
 
 **17.-Hacer un programa que calcule independientemente la suma de los pares y los impares de los números entre 1 y 1000, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;utilizando un Switch.**
 
-18.-Introducir una frase por teclado. Imprimirla cinco veces en filas consecutivas, pero cada impresión ir desplazada cuatro columnas hacia la derecha.
+18.-Introducir una frase por teclado. Imprimirla cinco veces en filas consecutivas, pero cada impresión ir desplazada cuatro &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;columnas hacia la derecha.
 
 **19.-Introducir un numero menor de 5000 y pasarlo a numero romano.**
 
