@@ -44,7 +44,7 @@
 
 22.-Introducir dos números por teclado y mediante un menú, calcule su suma, su resta, su multiplicación o su división.
 
-23.-Hacer un programa que nos permita introducir un numero por teclado y sobre el se realicen las siguientes operaciones: comprobar si es primo, hallar
+23.-Hacer un programa que nos permita introducir un numero por teclado y sobre el se realicen las siguientes operaciones: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;comprobar si es primo, hallar
      su factorial o imprimir su tabla de multiplicar.
 
 25.-Generar una matriz de 4 filas y 5 columnas con números aleatorios entre 1 y 100, e imprimirla.
