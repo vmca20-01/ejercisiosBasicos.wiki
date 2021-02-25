@@ -32,7 +32,7 @@
 
 16.-Hacer un pseudocódigo que cuente las veces que aparece una determinada letra en una frase introducidos por teclado.
 
-**17.-Hacer un programa que calcule independientemente la suma de los pares y los impares de los números entre 1 y 1000, &nbsp;&nbsp;&nbsp;&nbsp;utilizando un Switch.**
+**17.-Hacer un programa que calcule independientemente la suma de los pares y los impares de los números entre 1 y 1000, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;utilizando un Switch.**
 
 18.-Introducir una frase por teclado. Imprimirla cinco veces en filas consecutivas, pero cada impresión ir desplazada cuatro columnas hacia la derecha.
 
