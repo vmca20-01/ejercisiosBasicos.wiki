@@ -35,4 +35,23 @@
 
 > Por ejemplo, en un array de 10 posiciones e indicamos mostrar los números acabados en 5, podría salir 155, 25, etc.
 
+36.-Crea una aplicación que pida un numero por teclado y después comprobaremos si el numero introducido es capicua, 
+    es decir, que se lee igual sin importar la dirección. Por ejemplo, si introducimos 30303 es capicua, 
+    si introducimos 30430 no es capicua. Piensa como puedes dar la vuelta al número. Una forma de pasar un número a un array es esta Character.
+    getNumericValue(cadena.charAt(posicion)).
+
+37.-Dado un array de números de 5 posiciones con los siguiente valores {1,2,3,4,5}, 
+     guardar los valores de este array en otro array distinto pero con los valores invertidos, 
+     es decir, que el segundo array deberá tener los valores {5,4,3,2,1}.
+
+38.-Indica si dos arrays creados por ti son iguales
+
+**39.-Ordenar un array de números con el método de la burbuja.**
+
+**40.-Ordenar un array de números con el método QuickSort.**
+
+**41.-Ordenar un array de números con el método que quieras y hacer una búsqueda binaria de cualquier numero.**
+
+
+
 
