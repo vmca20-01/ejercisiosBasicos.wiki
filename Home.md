@@ -20,7 +20,7 @@
 
 10.-Imprimir y contar los múltiplos de 3 desde 1 hasta un numero que introducimos por teclado.
 
-11.-Hacer un pseudocódigo que imprima los números del 1 al 100. Que calcule la suma de todos los números pares por un &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lado, y por otro, la de todos los impares.
+11.-Hacer un pseudocódigo que imprima los números del 1 al 100. Que calcule la suma de todos los números pares por un &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lado, y por otro, la de todos los impares.
 
 12.-Imprimir y contar los números que son múltiplos de 2 o de 3 que hay entre 1 y 100.
 
