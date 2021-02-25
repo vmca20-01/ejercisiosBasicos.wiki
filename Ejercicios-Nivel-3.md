@@ -14,7 +14,7 @@
 
 45) Nos piden crear una matriz de 4×4 de números enteros que inicialmente esta vacía, nos piden hacer un menú con estas opciones:
 
-> Rellenar TODA la matriz de números, debes pedírselo al usuario.
+* Rellenar TODA la matriz de números, debes pedírselo al usuario.
 * Suma de una fila que se pedirá al usuario (controlar que elija una correcta)
 * Suma de una columna que se pedirá al usuario (controlar que elija una correcta)
 * Sumar la diagonal principal (ver ejemplo)
