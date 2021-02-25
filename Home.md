@@ -10,7 +10,7 @@
 
 5.-Hacer un pseudocódigo que imprima los números impares hasta el 100 y que imprima cuantos impares hay.
 
-6.-Hacer un pseudocódigo que imprima todos los números naturales que hay desde la unidad hasta un numero que introducimos por teclado.
+6.-Hacer un pseudocódigo que imprima todos los números naturales que hay desde la unidad hasta un numero que &nbsp;introducimos por teclado.
 
 7.-Introducir tantas frases como queramos y contarlas.
 
