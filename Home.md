@@ -12,3 +12,5 @@
 
 6.-Hacer un pseudocódigo que imprima todos los números naturales que hay desde la unidad hasta un numero 
    que introducimos por teclado.
+
+7.-Introducir tantas frases como queramos y contarlas.
