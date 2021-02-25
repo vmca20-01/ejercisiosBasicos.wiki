@@ -133,3 +133,26 @@ Muestra el contenido de cada array multidimensional.
     3 9 6 
     5 7 4
 </pre>
+
+54.-Haga  un  programa  en  C#  que  calcule  la  suma  del  triángulo  inferior  más  el  triángulo superior de una matriz cuadrada de n X n (2 ≤ n ≤ 50), 
+    dejando el resultado en el triángulo inferior de otra matriz cuadrada de dimensión n X n. 
+    La matriz resultante tendrá 0 en la diagonal y en el triángulo superior
+
+<pre>
+EJEMPLO DE MATRIZ:
+
+    5  7  8  9  10 
+    1  6  4  5  6 
+    2  3  9  2  3 
+    4  5  6  4  1 
+    7  8  9  3  10 
+
+EJEMPLO DE MATRIZ RESULTANTE:
+
+    0   0   0  0  0 
+    8   0   0  0  0 
+    10  7   0  0  0 
+    13  10  8  0  0 
+    17  14  12 11 0
+</pre>
+
