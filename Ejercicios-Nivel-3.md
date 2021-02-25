@@ -116,7 +116,7 @@ Muestra el contenido de cada array multidimensional.
    4.  Mostrar, para cada columna, el promedio de sus valores y el mayor valor. 
    5.  El mayor valor almacenado en toda la Matriz, indicando en que fila y columna se encuentra
 
-53.-Elabore un programa en C# que lea una matriz de m X n (m y n son valores positivos menores a 10) y la escriba poniendo las columnas como renglones y los renglones como columnas.Por ejemplo:  Si  el  usuario  ingresó  como  valores  de  m=3  y  n=5,  y  para  cada  celda  de  la  matriz  lo siguiente:
+53.-Elabore un programa en C# que lea una matriz de m X n (m y n son valores positivos menores a 10) y la escriba poniendo &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;las columnas como renglones y los renglones como columnas.Por ejemplo:  Si  el  usuario  ingresó  como  valores  de  m=3  y  n=5,  y  para  cada  celda  de  la  matriz  lo siguiente:
 
 <pre>
   EJEMPLO DE MATRIZ:
